@@ -6,7 +6,11 @@ struct Point {
 
 #[derive(Debug)]
 enum Message {
-    // TODO: Define the different variants used below.
+    Resize { width: u8, height: u8 }, // TODO: Define the different variants used below.
+    Move(Point),
+    Quit,
+    ChangeColor(usize, usize, usize),
+    Echo(String),
 }
 
 impl Message {
