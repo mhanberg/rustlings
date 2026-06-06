@@ -10,6 +10,10 @@ fn factorial(num: u64) -> u64 {
     // - additional variables
     // For an extra challenge, don't use:
     // - recursion
+
+    // mitch: i used fold here at first but the compiler told me to use product, which then said into_iter was
+    // redundant.
+    (1..num + 1).product()
 }
 
 fn main() {
